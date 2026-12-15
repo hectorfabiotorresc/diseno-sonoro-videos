@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.517 --> 00:00:04.917
+[a tone with a gritty zipper
+noise; then the same move, smooth]
+
+00:00:07.050 --> 00:00:08.815
+The first half had a bug.
+
+00:00:08.815 --> 00:00:13.320
+Both halves do exactly the same
+thing: they turn the volume down.
+
+00:00:13.320 --> 00:00:16.370
+By the end of this video,
+you will know how to fix it.
+
+00:00:24.383 --> 00:00:26.898
+Digital audio is a row of numbers:
+
+00:00:26.898 --> 00:00:29.798
+forty-eight thousand every
+second, for each channel.
+
+00:00:29.798 --> 00:00:31.881
+A plugin is a small machine that receives
+
+00:00:31.881 --> 00:00:34.363
+those numbers and returns others, on time.
+
+00:00:35.133 --> 00:00:39.058
+They do not arrive one by
+one. They arrive in blocks.
+
+00:00:39.058 --> 00:00:41.963
+If the block has two hundred
+and fifty-six samples,
+
+00:00:41.963 --> 00:00:44.543
+you have about five
+milliseconds to finish.
+
+00:00:44.543 --> 00:00:47.333
+If you are late, the
+audience hears a click.
+
+00:00:48.633 --> 00:00:52.788
+This is Umbral, threshold, the
+first plugin of the course.
+
+00:00:52.788 --> 00:00:54.638
+Gain, two filters, and a meter.
+
+00:00:54.638 --> 00:00:57.993
+Small enough to understand completely.
+
+00:00:58.758 --> 00:01:03.358
+This is its heart. For every
+sample, multiply by the gain.
+
+00:01:04.550 --> 00:01:05.995
+And here is the bug.
+
+00:01:05.995 --> 00:01:09.760
+If the gain changes between
+two blocks, the signal jumps.
+
+00:01:09.760 --> 00:01:13.710
+One jump is a click. Many jumps
+are that zipper you heard.
+
+00:01:15.217 --> 00:01:19.387
+The cure is one line. Do
+not go to the new value.
+
+00:01:19.387 --> 00:01:22.177
+Walk toward it, a little at every sample.
+
+00:01:23.392 --> 00:01:27.792
+[a tone with a gritty zipper
+noise; then the same move, smooth]
+
+00:01:29.925 --> 00:01:33.370
+Two rules for this thread.
+Never ask for memory.
+
+00:01:33.370 --> 00:01:35.055
+Never wait for anybody.
+
+00:01:35.055 --> 00:01:38.690
+The drawing of the meter lives
+somewhere else, and it can be late.
+
+00:01:38.690 --> 00:01:40.145
+The sound cannot.
+
+00:01:40.883 --> 00:01:42.043
+Your turn.
+
+00:01:42.043 --> 00:01:46.338
+Open Umbral with no smoothing,
+and find the bug with your ears.
+
+00:01:46.338 --> 00:01:50.183
+Then fix it, and let the tests
+tell you whether you were right.

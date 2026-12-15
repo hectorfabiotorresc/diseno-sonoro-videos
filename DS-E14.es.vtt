@@ -1,0 +1,114 @@
+WEBVTT
+
+00:00:00.517 --> 00:00:04.917
+[A dónde vamos]
+
+00:00:11.050 --> 00:00:15.360
+Un sonido, una imagen y un plugin que
+comparten una idea: la distancia.
+
+00:00:15.360 --> 00:00:18.155
+Construyámoslo desde cero.
+
+00:00:18.155 --> 00:00:19.670
+Pausa cuando lo necesites.
+
+00:00:27.758 --> 00:00:29.538
+Paso uno: el sonido.
+
+00:00:29.538 --> 00:00:32.428
+Abre tu editor con el
+cuenco de la semana dos.
+
+00:00:32.428 --> 00:00:35.608
+Comprueba que empieza
+y termina en silencio
+
+00:00:35.608 --> 00:00:37.598
+y que su pico deja un poco de espacio.
+
+00:00:38.142 --> 00:00:42.542
+[golpe en un cuenco de metal; la
+resonancia se apaga despacio]
+
+00:00:43.675 --> 00:00:47.780
+Paso dos: el plugin.
+Inserta Punto en esa pista.
+
+00:00:47.780 --> 00:00:50.655
+Distancia en dos metros,
+obstáculo en cero.
+
+00:00:50.655 --> 00:00:55.115
+Ahora aleja la fuente despacio y
+escucha qué desaparece primero.
+
+00:00:55.683 --> 00:01:00.083
+[el sonido se aleja poco a poco]
+
+00:01:06.217 --> 00:01:09.491
+Paso tres: el puente.
+Enciende OSC en el plugin.
+
+00:01:09.491 --> 00:01:10.592
+Nada cambia en el sonido.
+
+00:01:10.592 --> 00:01:14.492
+Pero ahora, sesenta veces por segundo,
+
+00:01:14.492 --> 00:01:17.557
+Punto le dice a la red qué
+tan lejos está la fuente.
+
+00:01:18.842 --> 00:01:20.672
+Paso cuatro: la imagen.
+
+00:01:20.672 --> 00:01:25.402
+En TouchDesigner, la entrada OSC
+escucha en ese mismo puerto.
+
+00:01:25.402 --> 00:01:29.042
+Si los números se mueven cuando
+mueves la fuente, están conectados.
+
+00:01:29.042 --> 00:01:32.422
+Si no, revisa el puerto antes
+que cualquier otra cosa.
+
+00:01:33.175 --> 00:01:34.410
+Paso cinco: la decisión.
+
+00:01:34.410 --> 00:01:38.420
+La distancia abre o cierra
+la niebla. Cerca y claro.
+
+00:01:38.420 --> 00:01:41.390
+Lejos y perdido. No porque se vea bien,
+
+00:01:41.390 --> 00:01:43.050
+sino porque eso es lo que la distancia
+
+00:01:43.050 --> 00:01:46.655
+le hace a alguien que intentas encontrar.
+
+00:01:47.225 --> 00:01:51.625
+[Un gesto, dos sentidos]
+
+00:02:01.758 --> 00:02:04.473
+Si no funcionó la primera vez, bien.
+
+00:02:04.473 --> 00:02:07.253
+Escribe qué falló y cómo lo encontraste.
+
+00:02:07.253 --> 00:02:09.478
+Esa página vale más que el resultado.
+
+00:02:10.217 --> 00:02:11.282
+Te toca.
+
+00:02:11.282 --> 00:02:16.922
+Reemplaza las tres piezas por las
+tuyas: tu sonido, tu plugin, tu imagen.
+
+00:02:16.922 --> 00:02:18.097
+Conserva una sola idea.

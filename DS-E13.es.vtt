@@ -1,0 +1,98 @@
+WEBVTT
+
+00:00:00.717 --> 00:00:03.517
+Cualquiera puede poner cuarenta
+perillas en una pantalla.
+
+00:00:03.517 --> 00:00:06.417
+Lo difícil es decidir
+cuáles tres importan.
+
+00:00:14.717 --> 00:00:16.982
+Niebla empezó con una
+frase, no con un algoritmo:
+
+00:00:16.982 --> 00:00:21.797
+necesito que un gesto se convierta en
+un lugar donde uno pueda quedarse.
+
+00:00:22.550 --> 00:00:27.510
+La frase elige el método, la granulación,
+y luego elige los controles.
+
+00:00:27.510 --> 00:00:30.490
+Tamaño: cuánto sobrevive de la fuente.
+
+00:00:30.490 --> 00:00:32.940
+Densidad: qué tan lleno está el lugar.
+
+00:00:32.940 --> 00:00:36.130
+Dispersión: qué tan lejos
+estamos del tiempo original.
+
+00:00:36.683 --> 00:00:41.083
+[un golpe limpio se disuelve
+en una textura continua]
+
+00:00:47.217 --> 00:00:49.112
+Un rango también es una decisión.
+
+00:00:49.112 --> 00:00:52.837
+Por debajo de cinco milisegundos,
+los granos se vuelven un zumbido.
+
+00:00:52.837 --> 00:00:55.892
+Por encima de medio
+segundo son solo copias.
+
+00:00:55.892 --> 00:00:58.397
+Por eso la perilla
+termina ahí, a propósito.
+
+00:00:59.800 --> 00:01:02.910
+Cuando agregas granos, sube el nivel.
+
+00:01:02.910 --> 00:01:06.555
+Si el plugin no compensa,
+más fuerte sonará mejor,
+
+00:01:06.555 --> 00:01:09.080
+y estarás juzgando volumen, no textura.
+
+00:01:09.842 --> 00:01:11.452
+Ahora intentamos romperlo.
+
+00:01:11.452 --> 00:01:14.762
+Entra silencio, sale silencio.
+La señal más fuerte.
+
+00:01:14.762 --> 00:01:16.127
+Todos los tamaños de búfer.
+
+00:01:16.127 --> 00:01:18.497
+Parámetros lanzados de un extremo al otro.
+
+00:01:18.497 --> 00:01:20.562
+Guardar, cerrar, abrir otra vez.
+
+00:01:21.758 --> 00:01:24.458
+Un plugin no es profesional
+porque compila.
+
+00:01:24.458 --> 00:01:26.169
+Se gana la confianza cuando sobrevivió
+
+00:01:26.169 --> 00:01:28.398
+a pruebas que otra persona puede repetir.
+
+00:01:29.133 --> 00:01:32.488
+Te toca. Escribe la frase
+de tu propio plugin.
+
+00:01:32.488 --> 00:01:37.588
+Luego tres controles, cada uno con
+nombre, rango, valor inicial y razón.
+
+00:01:37.588 --> 00:01:40.713
+Nada de código esta semana hasta
+que otra persona lo entienda.

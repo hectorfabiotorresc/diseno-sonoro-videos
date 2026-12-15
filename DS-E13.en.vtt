@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.717 --> 00:00:03.517
+Anybody can put forty knobs on a screen.
+
+00:00:03.517 --> 00:00:06.417
+The difficult part is
+deciding which three matter.
+
+00:00:14.717 --> 00:00:18.457
+Niebla began with a sentence,
+not with an algorithm:
+
+00:00:18.457 --> 00:00:21.797
+I need a gesture to become
+a place where you can stay.
+
+00:00:22.550 --> 00:00:24.510
+The sentence chooses the method,
+
+00:00:24.510 --> 00:00:27.510
+granulation, and then it
+chooses the controls.
+
+00:00:27.510 --> 00:00:30.490
+Size: how much of the source survives.
+
+00:00:30.490 --> 00:00:32.940
+Density: how full the place is.
+
+00:00:32.940 --> 00:00:36.130
+Scatter: how far we are
+from the original time.
+
+00:00:36.683 --> 00:00:41.083
+[a clean strike dissolves
+into a continuous texture]
+
+00:00:47.217 --> 00:00:49.112
+A range is also a decision.
+
+00:00:49.112 --> 00:00:52.837
+Below five milliseconds,
+grains become a buzz.
+
+00:00:52.837 --> 00:00:55.892
+Above half a second, they are only copies.
+
+00:00:55.892 --> 00:00:58.397
+So the knob stops there, on purpose.
+
+00:00:59.800 --> 00:01:02.910
+When you add more grains, the level rises.
+
+00:01:02.910 --> 00:01:06.555
+If the plugin does not compensate,
+louder will sound better,
+
+00:01:06.555 --> 00:01:09.080
+and you will be judging
+volume, not texture.
+
+00:01:09.842 --> 00:01:13.562
+Now we try to break it.
+Silence in, silence out.
+
+00:01:13.562 --> 00:01:16.127
+The loudest signal. Every buffer size.
+
+00:01:16.127 --> 00:01:18.497
+Parameters thrown from
+one end to the other.
+
+00:01:18.497 --> 00:01:20.562
+Save, close, open again.
+
+00:01:21.758 --> 00:01:24.458
+A plugin is not professional
+because it compiles.
+
+00:01:24.458 --> 00:01:28.398
+It earns trust when it has survived
+tests that somebody else can repeat.
+
+00:01:29.133 --> 00:01:32.488
+Your turn. Write the sentence
+for your own plugin.
+
+00:01:32.488 --> 00:01:34.755
+Then three controls, each with a name,
+
+00:01:34.755 --> 00:01:37.588
+a range, a starting value, and a reason.
+
+00:01:37.588 --> 00:01:40.713
+No code this week, until
+somebody else understands it.

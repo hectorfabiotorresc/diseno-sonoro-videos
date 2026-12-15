@@ -1,0 +1,110 @@
+WEBVTT
+
+00:00:00.717 --> 00:00:06.037
+Lo has visto mil veces. Sube
+el volumen y el círculo crece.
+
+00:00:06.037 --> 00:00:09.417
+Está sincronizado, es
+correcto y no dice nada.
+
+00:00:18.017 --> 00:00:22.417
+[El mismo sonido, otra pregunta]
+
+00:00:30.550 --> 00:00:33.520
+Aquí el tamaño nunca sigue al volumen.
+
+00:00:33.520 --> 00:00:37.642
+Lo que ves es la materia del
+sonido: qué tan brillante es,
+
+00:00:37.642 --> 00:00:41.450
+qué tan áspero, cómo empieza
+y qué deja su silencio.
+
+00:00:42.217 --> 00:00:44.817
+Esta es la red real, en TouchDesigner.
+
+00:00:44.817 --> 00:00:47.952
+El sonido entra por la izquierda,
+en un operador de canales.
+
+00:00:47.952 --> 00:00:49.237
+Luego lo medimos.
+
+00:00:49.967 --> 00:00:53.097
+El espectro nos dice
+dónde está la energía.
+
+00:00:53.097 --> 00:00:56.422
+Su centro de gravedad es una
+buena estimación del brillo.
+
+00:00:56.422 --> 00:00:59.447
+Su planitud nos dice si
+oímos un tono o un soplo.
+
+00:01:00.217 --> 00:01:04.892
+Entre la medida y la imagen siempre
+hay una curva y una demora.
+
+00:01:04.892 --> 00:01:08.802
+La curva es criterio.
+El suavizado es tiempo.
+
+00:01:08.802 --> 00:01:13.177
+Una subida rápida y una caída lenta
+ya se sienten como una respiración.
+
+00:01:14.383 --> 00:01:16.473
+Ahora di la razón en voz alta.
+
+00:01:16.473 --> 00:01:18.768
+Los sonidos brillantes
+rayan esta superficie
+
+00:01:18.768 --> 00:01:20.948
+porque el brillo se siente como un filo.
+
+00:01:20.948 --> 00:01:24.623
+Si no puedes terminar la frase
+después del porque, cambia el mapeo.
+
+00:01:25.383 --> 00:01:28.813
+Y después, pruébalo. Una
+de estas dos es verdadera.
+
+00:01:28.813 --> 00:01:31.983
+En la otra, la imagen está
+oyendo un momento distinto.
+
+00:01:32.475 --> 00:01:36.875
+[A]
+
+00:01:40.808 --> 00:01:45.208
+[B]
+
+00:01:49.342 --> 00:01:50.977
+La verdadera era la B.
+
+00:01:50.977 --> 00:01:54.127
+Si tu público no las
+distingue mejor que el azar,
+
+00:01:54.127 --> 00:01:56.522
+tu imagen es un hermoso
+papel de colgadura.
+
+00:01:56.522 --> 00:01:59.132
+Si las distingue, pregúntale cómo.
+
+00:01:59.132 --> 00:02:01.222
+Sus palabras son tu próxima versión.
+
+00:02:02.342 --> 00:02:06.552
+Te toca. Abre el primer
+proyecto. Reemplaza un mapeo,
+
+00:02:06.552 --> 00:02:10.162
+escribe su porque y haz la prueba
+del barajado con tres personas.

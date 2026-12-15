@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.517 --> 00:00:04.917
+[un tono con ruido áspero de cremallera;
+luego el mismo gesto, limpio]
+
+00:00:07.050 --> 00:00:08.815
+La primera mitad tenía un error.
+
+00:00:08.815 --> 00:00:13.320
+Las dos hacen exactamente
+lo mismo: bajar el volumen.
+
+00:00:13.320 --> 00:00:16.370
+Al final de este video
+sabrás cómo arreglarlo.
+
+00:00:24.383 --> 00:00:26.898
+El audio digital es una fila de números:
+
+00:00:26.898 --> 00:00:29.798
+cuarenta y ocho mil por
+segundo, por cada canal.
+
+00:00:29.798 --> 00:00:32.009
+Un plugin es una pequeña
+máquina que recibe
+
+00:00:32.009 --> 00:00:34.363
+esos números y devuelve otros, a tiempo.
+
+00:00:35.133 --> 00:00:37.218
+No llegan uno por uno. Llegan en bloques.
+
+00:00:37.218 --> 00:00:41.963
+Si el bloque tiene doscientas
+cincuenta y seis muestras,
+
+00:00:41.963 --> 00:00:44.543
+tienes unos cinco
+milisegundos para terminar.
+
+00:00:44.543 --> 00:00:47.333
+Si llegas tarde, el público oye un clic.
+
+00:00:48.633 --> 00:00:52.788
+Este es Umbral, el
+primer plugin del curso.
+
+00:00:52.788 --> 00:00:54.638
+Ganancia, dos filtros y un medidor.
+
+00:00:54.638 --> 00:00:57.993
+Tan pequeño que se puede
+entender por completo.
+
+00:00:58.758 --> 00:01:00.283
+Este es su corazón.
+
+00:01:00.283 --> 00:01:03.358
+Para cada muestra,
+multiplica por la ganancia.
+
+00:01:04.550 --> 00:01:05.995
+Y aquí está el error.
+
+00:01:05.995 --> 00:01:09.760
+Si la ganancia cambia entre
+dos bloques, la señal salta.
+
+00:01:09.760 --> 00:01:11.440
+Un salto es un clic.
+
+00:01:11.440 --> 00:01:13.710
+Muchos saltos son esa
+cremallera que oíste.
+
+00:01:15.217 --> 00:01:19.387
+La cura es una línea. No
+saltes al valor nuevo.
+
+00:01:19.387 --> 00:01:22.177
+Camina hacia él, un poco en cada muestra.
+
+00:01:23.392 --> 00:01:27.792
+[un tono con ruido áspero de cremallera;
+luego el mismo gesto, limpio]
+
+00:01:29.925 --> 00:01:33.370
+Dos reglas para este hilo.
+Nunca pidas memoria.
+
+00:01:33.370 --> 00:01:35.055
+Nunca esperes a nadie.
+
+00:01:35.055 --> 00:01:38.690
+El dibujo del medidor vive en
+otro lugar y puede llegar tarde.
+
+00:01:38.690 --> 00:01:40.145
+El sonido, no.
+
+00:01:40.883 --> 00:01:42.043
+Te toca.
+
+00:01:42.043 --> 00:01:46.338
+Abre Umbral sin suavizado y
+encuentra el error con tus oídos.
+
+00:01:46.338 --> 00:01:50.183
+Luego arréglalo y deja que las
+pruebas te digan si tenías razón.

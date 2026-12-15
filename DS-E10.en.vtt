@@ -1,0 +1,110 @@
+WEBVTT
+
+00:00:00.717 --> 00:00:03.252
+You have seen this a thousand times.
+
+00:00:03.252 --> 00:00:06.037
+Volume goes up, the circle gets bigger.
+
+00:00:06.037 --> 00:00:09.417
+It is synchronized, it is
+correct, and it says nothing.
+
+00:00:18.017 --> 00:00:22.417
+[Same sound, another question]
+
+00:00:30.550 --> 00:00:33.520
+Here, the size never follows the volume.
+
+00:00:33.520 --> 00:00:36.445
+What you see is the material of
+the sound: how bright it is,
+
+00:00:36.445 --> 00:00:41.450
+how rough, how it begins, and
+what its silence leaves behind.
+
+00:00:42.217 --> 00:00:44.817
+This is the real network,
+in TouchDesigner.
+
+00:00:44.817 --> 00:00:47.952
+Sound enters on the left,
+as a channel operator.
+
+00:00:47.952 --> 00:00:49.237
+Then we measure it.
+
+00:00:49.967 --> 00:00:53.097
+The audio spectrum tells
+us where the energy is.
+
+00:00:53.097 --> 00:00:56.422
+Its center of gravity is a
+good estimate of brightness.
+
+00:00:56.422 --> 00:00:59.447
+Its flatness tells us if we
+hear a tone or a breath.
+
+00:01:00.217 --> 00:01:04.892
+Between the measurement and the image,
+there is always a curve, and a delay.
+
+00:01:04.892 --> 00:01:08.802
+The curve is taste. The smoothing is time.
+
+00:01:08.802 --> 00:01:13.177
+A fast rise and a slow fall
+already feel like breathing.
+
+00:01:14.383 --> 00:01:16.473
+Now say the reason out loud.
+
+00:01:16.473 --> 00:01:20.948
+Bright sounds scratch this surface,
+because brightness feels like an edge.
+
+00:01:20.948 --> 00:01:24.623
+If you cannot finish the sentence
+after because, change the mapping.
+
+00:01:25.383 --> 00:01:28.813
+And then, test it. One
+of these two is true.
+
+00:01:28.813 --> 00:01:31.983
+In the other, the image is
+listening to a different moment.
+
+00:01:32.475 --> 00:01:36.875
+[A]
+
+00:01:40.808 --> 00:01:45.208
+[B]
+
+00:01:49.342 --> 00:01:50.977
+The true one was B.
+
+00:01:50.977 --> 00:01:54.127
+If your viewers cannot tell
+them apart better than chance,
+
+00:01:54.127 --> 00:01:56.522
+your image is beautiful wallpaper.
+
+00:01:56.522 --> 00:01:59.132
+If they can, ask them how.
+
+00:01:59.132 --> 00:02:01.222
+Their words are your next version.
+
+00:02:02.342 --> 00:02:05.162
+Your turn. Open the first project.
+
+00:02:05.162 --> 00:02:07.817
+Replace one mapping, write its because,
+
+00:02:07.817 --> 00:02:10.162
+and run the shuffle
+test with three people.
