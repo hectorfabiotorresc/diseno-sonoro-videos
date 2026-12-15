@@ -1,0 +1,147 @@
+WEBVTT
+
+00:00:00.517 --> 00:00:04.917
+[deep strikes, grinding
+gears, steam in a large hall]
+
+00:00:08.050 --> 00:00:10.520
+That circle is not an
+animation. It is listening.
+
+00:00:10.520 --> 00:00:14.930
+By the end of this video you
+will know how to build it,
+
+00:00:14.930 --> 00:00:17.290
+even if you have never
+opened this program.
+
+00:00:25.300 --> 00:00:27.000
+This is TouchDesigner.
+
+00:00:27.000 --> 00:00:29.605
+On the left is the
+network, where you work.
+
+00:00:29.605 --> 00:00:31.680
+On the top right is the result.
+
+00:00:31.680 --> 00:00:34.875
+Below it are the settings of
+the box you have selected.
+
+00:00:34.875 --> 00:00:36.960
+Look there first when you are lost.
+
+00:00:37.717 --> 00:00:39.637
+Every box does one thing.
+
+00:00:39.637 --> 00:00:43.667
+The green ones are called CHOPs,
+and they carry numbers and sound.
+
+00:00:43.667 --> 00:00:47.137
+The purple ones are called
+TOPs, and they carry images.
+
+00:00:47.137 --> 00:00:49.137
+The cables go from left to right.
+
+00:00:49.883 --> 00:00:53.008
+Press Tab, choose CHOP,
+and type Audio File In.
+
+00:00:53.008 --> 00:00:54.208
+That is the sound.
+
+00:00:54.208 --> 00:00:57.703
+Then add Audio Device Out, connect
+them, and you can hear it.
+
+00:00:58.592 --> 00:01:01.998
+Next, Analyze. Set it to RMS Power.
+
+00:01:01.998 --> 00:01:08.312
+It turns thousands of samples into
+one number, the loudness right now.
+
+00:01:09.050 --> 00:01:12.490
+That number is very small, so
+we stretch it with a Math.
+
+00:01:12.490 --> 00:01:16.010
+From zero to point one
+five, to zero to one.
+
+00:01:16.010 --> 00:01:20.170
+I measured this sound to choose
+that value. Measure yours.
+
+00:01:20.925 --> 00:01:23.525
+Limit keeps it between zero and one.
+
+00:01:23.525 --> 00:01:28.705
+Lag makes it move up fast and come down
+slowly, so the image does not shake.
+
+00:01:28.705 --> 00:01:32.205
+And Null is the clean exit,
+with a name we can remember.
+
+00:01:32.967 --> 00:01:34.412
+Now the image.
+
+00:01:34.412 --> 00:01:38.012
+Add a Circle, and in its
+radius write this expression.
+
+00:01:38.012 --> 00:01:42.067
+It takes the number from null
+level, and uses it as a size.
+
+00:01:43.350 --> 00:01:47.400
+[deep strikes, grinding
+gears, steam in a large hall]
+
+00:01:47.883 --> 00:01:51.123
+The second part is a
+video with its own sound.
+
+00:01:51.123 --> 00:01:53.583
+Movie File In reads the picture.
+
+00:01:53.583 --> 00:01:58.063
+Audio Movie reads the sound of that
+same file, so the two stay together.
+
+00:01:58.800 --> 00:02:02.330
+Then a Level changes the
+brightness with the same number.
+
+00:02:02.330 --> 00:02:04.940
+When the voice speaks, the light opens.
+
+00:02:05.475 --> 00:02:09.875
+[The voice opens the light]
+
+00:02:15.008 --> 00:02:18.868
+Press F one, and only the
+result stays on the screen.
+
+00:02:18.868 --> 00:02:22.948
+That is what your audience will
+see. Escape brings you back.
+
+00:02:23.717 --> 00:02:26.522
+Your turn. Open the starter file,
+
+00:02:26.522 --> 00:02:29.552
+and build the first part without
+looking at the finished one.
+
+00:02:29.552 --> 00:02:31.312
+Then change the sound,
+
+00:02:31.312 --> 00:02:34.497
+and adjust that single value
+until your circle listens too.

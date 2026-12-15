@@ -1,0 +1,201 @@
+WEBVTT
+
+00:00:00.717 --> 00:00:02.032
+Forty seconds.
+
+00:00:02.032 --> 00:00:05.542
+A man, a tape recorder,
+and a voice on the tape.
+
+00:00:05.542 --> 00:00:07.627
+Right now it is silent.
+
+00:00:07.627 --> 00:00:10.477
+In a few minutes you will
+know every step to finish it.
+
+00:00:11.183 --> 00:00:15.583
+[Finished]
+
+00:00:30.717 --> 00:00:35.527
+I work in Logic Pro, and everything
+you see here I tested on this scene.
+
+00:00:35.527 --> 00:00:38.327
+If you use Windows, or
+you do not have Logic,
+
+00:00:38.327 --> 00:00:41.287
+DaVinci Resolve is free
+and does the same job.
+
+00:00:41.287 --> 00:00:43.097
+The written guide has both.
+
+00:00:43.842 --> 00:00:45.132
+First, the picture.
+
+00:00:45.132 --> 00:00:47.647
+New project, then File, Movie, Open Movie.
+
+00:00:47.647 --> 00:00:51.407
+Logic warns you that the
+speeds do not match.
+
+00:00:51.407 --> 00:00:54.087
+The film runs at twenty-four
+frames per second.
+
+00:00:54.087 --> 00:00:55.802
+Choose Use twenty-four.
+
+00:00:55.802 --> 00:00:58.862
+If you keep twenty-five, your
+time code will be wrong.
+
+00:00:59.592 --> 00:01:01.132
+Second, the map.
+
+00:01:01.132 --> 00:01:05.862
+Navigate, Other, Create Movie
+Scene Cut Markers, Entire Movie.
+
+00:01:05.862 --> 00:01:09.272
+Logic watches the film and
+puts a marker on every cut.
+
+00:01:10.008 --> 00:01:11.638
+Do not trust it blindly.
+
+00:01:11.638 --> 00:01:15.993
+In my test it found the four real cuts,
+and also one that does not exist.
+
+00:01:15.993 --> 00:01:20.058
+So open the marker list, check each
+position, and delete the false ones.
+
+00:01:20.058 --> 00:01:21.768
+Four cuts. Five shots.
+
+00:01:22.508 --> 00:01:23.998
+Then add your own.
+
+00:01:23.998 --> 00:01:28.128
+At twenty-nine seconds a key
+pops up and the tape stops.
+
+00:01:28.128 --> 00:01:30.218
+Nobody will mark that for you.
+
+00:01:30.218 --> 00:01:32.263
+Use Create Without Rounding,
+
+00:01:32.263 --> 00:01:35.228
+because the normal marker
+jumps to the nearest bar.
+
+00:01:35.967 --> 00:01:40.067
+Third, the sounds. Open the
+browser with the letter F,
+
+00:01:40.067 --> 00:01:43.577
+select the files, and drag
+them into the empty area.
+
+00:01:43.577 --> 00:01:45.627
+Choose Create new tracks.
+
+00:01:46.383 --> 00:01:50.828
+If Logic asks about forty-eight
+kilohertz, choose Change Project.
+
+00:01:50.828 --> 00:01:53.003
+Video works at forty-eight.
+
+00:01:53.758 --> 00:01:55.823
+Now look at where the sounds start.
+
+00:01:55.823 --> 00:01:59.713
+Mine landed slightly late, and
+that is enough to ruin the sync.
+
+00:01:59.713 --> 00:02:04.298
+Go back to the beginning, select them
+all, and use Edit, Move, To Playhead.
+
+00:02:05.050 --> 00:02:07.095
+Fourth, the voice.
+
+00:02:07.095 --> 00:02:12.070
+This is the tape as the microphone
+caught it, with the room and the hum.
+
+00:02:12.070 --> 00:02:15.170
+Then the same lines, cleaned and replaced.
+
+00:02:15.725 --> 00:02:20.125
+[Production sound]
+
+00:02:22.058 --> 00:02:26.458
+[Replaced line]
+
+00:02:28.592 --> 00:02:31.822
+Fifth, the foley. Watch the
+picture, not the timeline.
+
+00:02:31.822 --> 00:02:37.797
+Record the reach, the button and
+the cloth in separate takes.
+
+00:02:37.797 --> 00:02:41.832
+Three honest takes are better than one
+perfect take that nobody believes.
+
+00:02:42.592 --> 00:02:43.297
+Sixth, the room.
+
+00:02:43.297 --> 00:02:46.382
+When the tape stops, the
+rain is still there.
+
+00:02:46.382 --> 00:02:48.448
+Keep a track of room
+tone under everything,
+
+00:02:48.448 --> 00:02:51.472
+so the silence sounds like a
+place and not like an error.
+
+00:02:52.017 --> 00:02:56.417
+[All layers]
+
+00:03:04.550 --> 00:03:08.715
+Seventh, the delivery. File,
+Movie, Export Audio to Movie.
+
+00:03:08.715 --> 00:03:10.770
+Logic joins your mix to the picture.
+
+00:03:11.508 --> 00:03:15.228
+Linear PCM, forty-eight
+thousand, twenty-four bits.
+
+00:03:15.228 --> 00:03:18.373
+I compared the exported
+file with the original.
+
+00:03:18.373 --> 00:03:22.228
+The picture was identical, and the
+sound was not one sample late.
+
+00:03:23.342 --> 00:03:26.037
+Then open the file outside Logic.
+
+00:03:26.037 --> 00:03:29.747
+Watch it once with your eyes
+closed, and once on a phone.
+
+00:03:29.747 --> 00:03:33.842
+If the voice is still clear and the
+button still lands, you can send it.

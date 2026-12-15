@@ -1,0 +1,7 @@
+Cue ID,In Point,Out Point,Character,Dialog,Done
+1,01:00:04:00,01:00:07:10,The tape,"Hello. If you are listening to this, the house is empty.",No
+2,01:00:10:00,01:00:12:18,The tape,I left the key where we always leave it.,No
+3,01:00:16:12,01:00:17:12,The person,There is no key.,No
+4,01:00:18:22,01:00:20:04,The tape,Under the third stone.,No
+5,01:00:21:05,01:00:22:12,The person,There are no stones.,No
+6,01:00:25:12,01:00:27:02,The tape,Then someone is still living there.,No

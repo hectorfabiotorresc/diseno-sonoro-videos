@@ -1,0 +1,7 @@
+Cue ID,In Point,Out Point,Character,Dialog,Done
+1,01:00:04:00,01:00:07:10,La cinta,"Hola. Si está oyendo esto, la casa está vacía.",No
+2,01:00:10:00,01:00:12:18,La cinta,Dejé la llave donde siempre la dejamos.,No
+3,01:00:16:12,01:00:17:12,La persona,No hay ninguna llave.,No
+4,01:00:18:22,01:00:20:04,La cinta,Debajo de la tercera piedra.,No
+5,01:00:21:05,01:00:22:12,La persona,No hay piedras.,No
+6,01:00:25:12,01:00:27:02,La cinta,Entonces alguien todavía vive ahí.,No
